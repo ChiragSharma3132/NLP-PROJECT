@@ -1,0 +1,99 @@
+{
+  "sprint_planning_meeting": {
+    "title": "Sprint 42 Technical Planning & Infrastructure Review",
+    "category": "Meeting",
+    "reference_summary": "The engineering team held their Sprint 42 planning meeting focusing on database performance, mobile UI revamp, and developer workflow. Tech Lead Priya highlighted that MySQL latency reached 450ms and benchmarked PostgreSQL at 42ms. The team formally decided to migrate the production database to PostgreSQL and implement Redis session caching. David committed to deploying migration scripts to staging by Friday at 5 PM. Elena committed to completing the mobile dashboard refactor by next Wednesday. Product Manager Alex agreed to approve the AWS IAM staging permissions ticket today by 2 PM. Additionally, the team mandated a minimum 85 percent unit test coverage policy for all future pull requests.",
+    "key_points": [
+      "MySQL database latency spiked to 450ms; PostgreSQL benchmarks dropped latency to 42ms.",
+      "Frontend dashboard requires mobile optimization using Tailwind CSS and lazy loading.",
+      "Redis session caching approved to reduce database read pressure.",
+      "Strict policy established requiring 85% unit test coverage and two approvals per pull request."
+    ],
+    "decisions": [
+      "Decided to migrate primary database from MySQL to PostgreSQL.",
+      "Approved David's plan for Redis session caching.",
+      "Agreed that no PR will be merged without 85% test coverage and two approvals."
+    ],
+    "action_items": [
+      {
+        "task": "Approve AWS IAM staging ticket",
+        "assignee": "Alex",
+        "deadline": "Today before 2 PM"
+      },
+      {
+        "task": "Deploy schema migration scripts to staging and conduct stress tests",
+        "assignee": "David",
+        "deadline": "Friday, November 23rd at 5 PM"
+      },
+      {
+        "task": "Complete frontend mobile dashboard revamp",
+        "assignee": "Elena",
+        "deadline": "Next Wednesday, November 28th"
+      },
+      {
+        "task": "Optimize Docker layer caching and CI/CD test matrix",
+        "assignee": "Priya",
+        "deadline": "Monday"
+      }
+    ]
+  },
+  "ai_nlp_lecture": {
+    "title": "CS 685: Transformers and Self-Attention Mechanisms",
+    "category": "Lecture",
+    "reference_summary": "In this lecture, Prof. Miller explored Transformer architectures and self-attention mechanisms, contrasting them with sequential RNNs and LSTMs that suffer from non-parallelizability and vanishing gradients. The Transformer paper 'Attention Is All You Need' introduced self-attention computing pairwise relationships between tokens in constant O(1) path length. Attention is computed as softmax(Q * K^T / sqrt(d_k)) * V, scaled to prevent vanishing softmax gradients. Multi-head attention projects inputs into multiple subspaces for diverse linguistic representations, while positional encodings are required to restore sequence order information. Administrative deadlines were announced: Assignment 2 on PyTorch self-attention implementation is due next Friday, December 1st at 11:59 PM, and the midterm exam is scheduled for December 8th in Hall B.",
+    "key_points": [
+      "RNNs and LSTMs suffer from sequential training bottlenecks and gradient degradation over long spans.",
+      "Self-Attention computes pairwise token representations simultaneously with O(1) maximum path length.",
+      "Scaled Dot-Product formula applies square root of d_k division to avoid small softmax gradients.",
+      "Multi-Head Attention enables simultaneous focus on disparate linguistic subspaces.",
+      "Positional encodings are necessary to compensate for permutation invariance in self-attention."
+    ],
+    "decisions": [
+      "Midterm examination finalized for December 8th in Hall B."
+    ],
+    "action_items": [
+      {
+        "task": "Implement multi-head self-attention assignment in PyTorch and test on GPU cluster",
+        "assignee": "Students",
+        "deadline": "Next Friday, December 1st at 11:59 PM"
+      },
+      {
+        "task": "Prepare for midterm examination in Hall B",
+        "assignee": "Students",
+        "deadline": "December 8th"
+      }
+    ]
+  },
+  "executive_board_meeting": {
+    "title": "Q3 Executive Board Strategic Review & FY2027 Planning",
+    "category": "Meeting",
+    "reference_summary": "During the Q3 Strategic Review, CEO Marcus and executive leadership reviewed company performance and approved key expansion initiatives. CFO Sarah reported Q3 revenue of $48.5M (28% YoY growth), ARR exceeding $180M, and strong net dollar retention at 118%, backed by $92M in cash reserves and positive free cash flow. VP of Sales David reported 14 new Fortune 500 contract closures and proposed establishing a Frankfurt regional headquarters for European expansion. CTO Elena highlighted the need for SOC 2 Type II compliance and specialized inference chips to curb cloud costs by 35%. The board unanimously approved $8.5M for the Frankfurt office and $3.2M for inference infrastructure and security. Deadlines were established for the updated budget forecast (Nov 27), SOC 2 readiness audit (Dec 5), and European Sales Director candidate shortlists (Dec 15).",
+    "key_points": [
+      "Q3 revenue hit $48.5M (28% YoY growth), and ARR reached over $180M with $92M in liquid cash.",
+      "14 Fortune 500 contracts closed this quarter across finance and healthcare sectors.",
+      "Cloud infrastructure costs rose 14% due to AI inference workloads, prompting specialized hardware investment.",
+      "Board unanimously authorized $8.5M European expansion and $3.2M infrastructure & security budget."
+    ],
+    "decisions": [
+      "Unanimously decided to approve the $8.5M budget allocation for the Frankfurt European headquarters.",
+      "Unanimously decided to authorize the $3.2M AI hardware and SOC 2 security investment."
+    ],
+    "action_items": [
+      {
+        "task": "Finalize updated FY2027 budget forecast incorporating European expansion",
+        "assignee": "Sarah (CFO)",
+        "deadline": "Next Tuesday, November 27th"
+      },
+      {
+        "task": "Recruit European Regional Sales Director and submit shortlists",
+        "assignee": "David (VP of Sales)",
+        "deadline": "December 15th"
+      },
+      {
+        "task": "Complete SOC 2 Type II readiness review and deliver audit report",
+        "assignee": "Elena (CTO)",
+        "deadline": "December 5th"
+      }
+    ]
+  }
+}
